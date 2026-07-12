@@ -1,0 +1,15 @@
+# Игнорируем настройки и пароли
+backend/.env
+
+# Игнорируем библиотеки Node.js
+backend/node_modules/
+
+# Игнорируем сборки Flutter
+frontend/.dart_tool/
+frontend/.packages
+frontend/build/
+frontend/*.generated.dart
+
+# Игнорируем системные файлы платформ
+.DS_Store
+*.log
